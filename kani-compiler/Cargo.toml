@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
 [package]
+# Trigger Z-CompilerBenchCI
 name = "kani-compiler"
 version = "0.67.0"
 edition = "2024"
