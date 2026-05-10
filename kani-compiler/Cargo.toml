@@ -1,6 +1,7 @@
 # Copyright Kani Contributors
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
+# Trigger Z-CompilerBenchCI
 [package]
 name = "kani-compiler"
 version = "0.67.0"
